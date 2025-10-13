@@ -1,4 +1,4 @@
-Software Engineering student
+
 
 
 # 💻 Tech Stack:
